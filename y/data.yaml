@@ -1,0 +1,5 @@
+root: &r
+  a: !!python/name:os.getcwd
+  b: 1
+list:
+  - base

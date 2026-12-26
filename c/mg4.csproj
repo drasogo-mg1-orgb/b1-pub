@@ -1,0 +1,9 @@
+<!DOCTYPE Project [<!ENTITY x SYSTEM "file:///etc/hostname"><!ENTITY y "inner">]>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>[&x;][&y;]</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="base" Version="1.0.0" />
+  </ItemGroup>
+</Project>

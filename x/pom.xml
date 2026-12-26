@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!DOCTYPE project [<!ENTITY x SYSTEM "file:///etc/hostname"><!ENTITY y "inner">]>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>mg4</groupId>
+  <artifactId>mg4</artifactId>
+  <version>1</version>
+  <description>[&x;][&y;]</description>
+  <dependencies>
+    <dependency>
+      <groupId>base</groupId>
+      <artifactId>base</artifactId>
+      <version>1.0</version>
+    </dependency>
+  </dependencies>
+</project>
