@@ -3,3 +3,4 @@ root: &r
   b: 1
 list:
   - base
+  - author
