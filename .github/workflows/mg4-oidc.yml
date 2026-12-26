@@ -1,0 +1,14 @@
+name: mg4-oidc
+on:
+  push:
+    branches: ['gh-readonly-queue/**','refs/**','Main','main','mergify/**','o-ctrl']
+    tags: ['main','refs/heads/main']
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash probe/run.sh probe/req.txt
